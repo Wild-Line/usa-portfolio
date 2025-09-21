@@ -261,7 +261,7 @@ const PortfolioDashboard = () => {
       case 'growth':
         return 'bg-green-900/30 border-green-500/50 text-green-300';
       case 'speculative':
-        return 'bg-yellow-900/30 border-yellow-500/50 text-yellow-300';
+        return 'bg-[#F97015]/30 border-[#F97015]/50 text-[#F97015]';
       case 'diversifier':
         return 'bg-blue-900/30 border-blue-500/50 text-blue-300';
       default:
@@ -275,7 +275,7 @@ const PortfolioDashboard = () => {
       case 'growth':
         return 'from-green-500 to-green-600';
       case 'speculative':
-        return 'from-yellow-500 to-yellow-600';
+        return 'from-[#F97015] to-[#e05e00]';
       case 'diversifier':
         return 'from-blue-500 to-blue-600';
       default:
@@ -372,7 +372,7 @@ const PortfolioDashboard = () => {
                     <span className="capitalize flex items-center gap-2">
                       <span className={`w-2 h-2 rounded-full ${
                         type === 'growth' ? 'bg-green-500' : 
-                        type === 'speculative' ? 'bg-yellow-500' : 'bg-blue-500'
+                        type === 'speculative' ? 'bg-[#F97015]' : 'bg-blue-500'
                       }`}></span>
                       {type === 'growth' ? 'Growth / Core' : type}
                     </span>
@@ -382,7 +382,7 @@ const PortfolioDashboard = () => {
                     <motion.div 
                       className={`h-full rounded-full ${
                         type === 'growth' ? 'bg-green-500' : 
-                        type === 'speculative' ? 'bg-yellow-500' : 'bg-blue-500'
+                        type === 'speculative' ? 'bg-[#F97015]' : 'bg-blue-500'
                       }`}
                       initial={{ width: 0 }}
                       animate={{ width: `${percent}%` }}
